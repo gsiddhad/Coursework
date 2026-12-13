@@ -15,3 +15,7 @@ This repository combines several former repositories, each kept in its own folde
 | [Assembly](Assembly) | Assembly |
 | [Operating-Systems](Operating-Systems) | Operating-Systems |
 | [Unix-Network-Sockets-API](Unix-Network-Sockets-API) | Unix-Network-Sockets-API |
+| [Data-Analytics-Python](Data-Analytics-Python) | Data-Analytics-Python |
+| [Mathematics](Mathematics) | Mathematics |
+| [Artificial-Intelligence](Artificial-Intelligence) | Artificial-Intelligence |
+| [student_teacher_gui](student_teacher_gui) | student_teacher_gui |
